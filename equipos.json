@@ -1,0 +1,182 @@
+[
+  {
+    "clave_equipo": "MON-001-T1",
+    "modelo": "Monitor Signos Vitales X200",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "Urgencias"
+    }
+  },
+  {
+    "clave_equipo": "DEF-002-T1",
+    "modelo": "Desfibrilador Bifasico D5",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "Choque"
+    }
+  },
+  {
+    "clave_equipo": "VEN-003-T2",
+    "modelo": "Ventilador Mecanico V80",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 3",
+      "area": "UCI"
+    }
+  },
+  {
+    "clave_equipo": "BOM-004-T2",
+    "modelo": "Bomba Infusion I12",
+    "estado": "Mantenimiento",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Hospitalizacion"
+    }
+  },
+  {
+    "clave_equipo": "ECO-005-T1",
+    "modelo": "Ultrasonido Portatil U10",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "Imagenologia"
+    }
+  },
+  {
+    "clave_equipo": "RAY-006-T1",
+    "modelo": "Arco en C Movil R40",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Quirofano"
+    }
+  },
+  {
+    "clave_equipo": "ELE-007-T1",
+    "modelo": "Electrocardiografo E12",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "Consulta"
+    }
+  },
+  {
+    "clave_equipo": "INC-008-T2",
+    "modelo": "Incubadora Neonatal N9",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 4",
+      "area": "Neonatologia"
+    }
+  },
+  {
+    "clave_equipo": "ANE-009-T1",
+    "modelo": "Maquina Anestesia A500",
+    "estado": "Mantenimiento",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Quirofano"
+    }
+  },
+  {
+    "clave_equipo": "OXI-010-T2",
+    "modelo": "Concentrador Oxigeno O5",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 3",
+      "area": "UCI"
+    }
+  },
+  {
+    "clave_equipo": "ASP-011-T1",
+    "modelo": "Aspirador Secreciones S3",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "Urgencias"
+    }
+  },
+  {
+    "clave_equipo": "FOT-012-T2",
+    "modelo": "Lampara Fototerapia L2",
+    "estado": "Inactivo",
+    "ubicacion": {
+      "piso": "Piso 4",
+      "area": "Neonatologia"
+    }
+  },
+  {
+    "clave_equipo": "COL-013-T1",
+    "modelo": "Colposcopio Digital C7",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Ginecologia"
+    }
+  },
+  {
+    "clave_equipo": "DIA-014-T2",
+    "modelo": "Maquina Hemodialisis H60",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 3",
+      "area": "Nefrologia"
+    }
+  },
+  {
+    "clave_equipo": "END-015-T1",
+    "modelo": "Videoendoscopio HD E90",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Endoscopia"
+    }
+  },
+  {
+    "clave_equipo": "AUT-016-T3",
+    "modelo": "Autoclave Vapor V120",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": "CEYE"
+    }
+  },
+  {
+    "clave_equipo": "CAP-017-T2",
+    "modelo": "Capnografo Portatil K4",
+    "estado": "",
+    "ubicacion": {
+      "piso": "Piso 3",
+      "area": "UCI"
+    }
+  },
+  {
+    "clave_equipo": "DOP-018-T1",
+    "modelo": "Doppler Fetal DF1",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 2",
+      "area": "Ginecologia"
+    }
+  },
+  {
+    "clave_equipo": "MAR-019-T2",
+    "modelo": "Marcapasos Externo M8",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 3",
+      "area": "Cardiologia"
+    }
+  },
+  {
+    "clave_equipo": "GLU-020-T1",
+    "modelo": "Analizador Sangre A15",
+    "estado": "Activo",
+    "ubicacion": {
+      "piso": "Piso 1",
+      "area": ""
+    }
+  }
+]
