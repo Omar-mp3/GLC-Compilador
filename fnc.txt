@@ -1,0 +1,79 @@
+----- VARIABLES INICIALES -----
+json
+obj_list
+obj
+clave
+modelo
+estado
+ubicacion
+piso
+area 
+
+
+---- TERMINALES MAPEADAS A VARIABLES ----
+
+coma          → COMA 
+dos_pts       → DOS_PTS 
+cor_s         → COR_S
+cor_e         → COR_E 
+llave_s       → LLAVE_S 
+llave_e       → LLAVE_E 
+
+clave_ter     → clave
+val_cla       → VAL_CLA
+
+modelo_ter    → MODELO
+val_mod       → VAL_MOD 
+
+estado_ter    → ESTADO
+val_est       → VAL_EST 
+
+ubicacion_ter → UBICACION 
+
+piso_ter      → PISO 
+val_pis       → VAL_PIS 
+
+area_ter      → AREA 
+val_are       → VAL_ARE 
+
+
+------ COMBINACIONES ------
+
+content         → obj_list cor_e 
+obj_coma        → obj coma 
+clave_coma      → clave coma 
+modelo_coma     → modelo coma
+estado_coma     → estado coma
+piso_coma       → piso coma 
+
+mitad_obj_1     → clave_coma modelo_coma 
+mitad_obj_2     → estado_coma ubicacion 
+
+inicio_objeto   → llave_s mitad_obj_1
+fin_objeto      → mitad_obj_2 llave_e
+
+clave_llave     → clave_ter dos_pts
+modelo_llave    → modelo_ter dos_pts
+estado_llave    → estado_ter dos_pts
+ubicacion_llave → ubicacion_ter dos_pts
+piso_llave      → piso_ter dos_pts
+area_llave      → area_ter dos_pts
+
+ubi_obj_1       → llave_s piso_coma
+ubi_obj_2       → area llave_e
+
+ubicacion_obj   → ubi_obj_1 ubi_obj_2
+
+------ GLC INICIAL EN FNC -------
+json        → cor_s content
+obj_list    → obj_coma obj_list | inicio_objeto fin_objeto
+obj         → inicio_objeto fin_objeto
+clave       → clave_llave val_cla
+modelo      → modelo_llave val_mod
+estado      → estado_llave val_est
+ubicacion   → ubicacion_llave ubicacion_obj
+piso        → piso_llave val_pis
+area        → area_llave val_are
+
+
+
