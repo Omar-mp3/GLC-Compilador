@@ -3,7 +3,30 @@ import ply.lex as lex
 
 tokens = ()
 
-# Expresiones regulares
+# Expresiones regulares de las terminales
+t_CLAVE_TER = r'"clave_equipo"'
+t_MODELO_TER = r'"modelo"'
+t_ESTADO_TER = r'"estado"'
+t_UBICACION_TER = r'"ubicacion"'
+t_PISO_TER = r'"piso"'
+t_AREA_TER = r'"area"'
+
+# Expresiones regulares de los símbolos
+t_COMA = r','
+t_DOS_PTS = r':'
+t_COR_S = r'\['
+t_COR_E = r'\]'
+t_LLAVE_S = r'\{'
+t_LLAVE_E = r'\}'
+
+# Expresiones regulares de los valores
+t_VAL_CLA = r'"[A-Z]{3}-\d{3}-[A-Z]{3}"'
+t_VAL_MOD = r'"[A-Za-z0-9 ]+"'
+t_VAL_EST = r'"Activo|Inactivo|Mantenimiento|"'
+t_VAL_PIS = r'"Piso \d+"'
+t_VAL_ARE = r'"[A-Za-z ]+"'
+
+t_ignore = ' \t\n\r'  
 
 
 
