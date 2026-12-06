@@ -1,0 +1,21 @@
+clave_equipo, modelo, estado, ubicacion{piso, area}
+MON-001-T1, Monitor Signos Vitales X200, Activo, {Piso 1, Urgencias}
+DEF-002-T1, Desfibrilador Bifasico D5, Activo, {Piso 1, Choque}
+VEN-003-T2, Ventilador Mecanico V80, Activo, {Piso 3, UCI}
+BOM-004-T2, Bomba Infusion I12, Mantenimiento, {Piso 2, Hospitalizacion}
+ECO-005-T1, Ultrasonido Portatil U10, Activo, {Piso 1, Imagenologia}
+RAY-006-T1, Arco en C Movil R40, Activo, {Piso 2, Quirofano}
+ELE-007-T1, Electrocardiografo E12, Activo, {Piso 1, Consulta}
+INC-008-T2, Incubadora Neonatal N9, Activo, {Piso 4, Neonatologia}
+ANE-009-T1, Maquina Anestesia A500, Mantenimiento, {Piso 2, Quirofano}
+OXI-010-T2, Concentrador Oxigeno O5, Activo, {Piso 3, UCI}
+ASP-011-T1, Aspirador Secreciones S3, Activo, {Piso 1, Urgencias}
+FOT-012-T2, Lampara Fototerapia L2, Inactivo, {Piso 4, Neonatologia}
+COL-013-T1, Colposcopio Digital C7, Activo, {Piso 2, Ginecologia}
+DIA-014-T2, Maquina Hemodialisis H60, Activo, {Piso 3, Nefrologia}
+END-015-T1, Videoendoscopio HD E90, Activo, {Piso 2, Endoscopia}
+AUT-016-T3, Autoclave Vapor V120, Activo, {Piso 1, CEYE}
+CAP-017-T2, Capnografo Portatil K4, , {Piso 3, UCI}
+DOP-018-T1, Doppler Fetal DF1, Activo, {Piso 2, Ginecologia}
+MAR-019-T2, Marcapasos Externo M8, Activo, {Piso 3, Cardiologia}
+GLU-020-T1, Analizador Sangre A15, Activo, {Piso 1, }
